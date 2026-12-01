@@ -1089,6 +1089,7 @@ static const QemuIosDeviceInfo ios_devices[] = {
     { "ipad1",         "k48ap", 1024,  768, 1, 1, false, true,  true,  true,  A4_PANEL },
     { "iPod-Touch-4G", "n81ap",  640,  960, 2, 0, false, true,  false, false, A4_PANEL },
     { "iPhone-4",      "n90ap",  640,  960, 2, 0, true,  true,  true,  false, A4_PANEL },
+    { "iPhone-4S",     "n94ap",  640,  960, 2, 0, true,  true,  true,  false, A4_PANEL },
     /* The A6's EHCI carries its modem and Wi-Fi, no keyboard; the AK8963 compass (s5l8950.c a6_motion_init); no panel= */
     { "iPhone-5",      "n42ap",  640, 1136, 2, 0, true,  false, true,  false, A6_PANEL },
 };
